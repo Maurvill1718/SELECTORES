@@ -1,0 +1,17 @@
+h1 {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    color: rgb(0, 0, 0);
+}
+
+.rojo {
+    background-color: rgb(255, 0, 0);
+}
+
+#titulo {
+     font-size: 30px; 
+     background-color: rgb(217, 255, 0);
+    }
